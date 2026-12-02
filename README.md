@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project uses R to maintain and analyze historical price data for a personal Magic: The Gathering trading card collection.
+This project uses R to maintain and analyze historical price data for my personal Magic: The Gathering trading card collection.
 
 What began as a way to track collection value developed into a recurring data analytics workflow that processes weekly CSV exports, maintains historical records, and calculates statistics to evaluate individual card price movements.
 
@@ -17,7 +17,7 @@ The project combines data cleaning, record matching, statistical modeling, and v
 - Identify new acquisitions and changes in listed inventory.
 - Maintain separate historical records for sold cards.
 - Analyze short-term and long-term price movements.
-- Prepare analytical data for visualization in Tableau.
+- Identify cards that are worth trying to sell
 
 ## Technical Tools
 
@@ -25,7 +25,6 @@ The project combines data cleaning, record matching, statistical modeling, and v
 - **Tidyverse:** Data manipulation, joins, and transformations
 - **Linear Regression:** Modeling historical price trends
 - **CSV:** Data storage and weekly updates
-- **Tableau:** Interactive data visualization
 
 ## Project Workflow
 
@@ -84,11 +83,6 @@ The model's R² is also calculated to evaluate how closely the observed log-pric
 
 These statistics describe historical price behavior and should not be interpreted as guaranteed future returns.
 
-## Data Visualization
-
-The resulting analytical dataset is used in Tableau to explore collection value, individual card performance, and historical pricing trends.
-
-*Dashboard screenshots will be added here.*
 
 ## Repository Notes
 
@@ -103,3 +97,4 @@ Local file paths have been excluded from the public versions. The repository is 
 - Reduce manual configuration.
 - Expand interactive visualizations.
 - Improve reproducibility using sample datasets.
+- Combine tracked metrics to create a 'seller score'. A number used to help determine if a card should be listed or not. 
